@@ -1,7 +1,7 @@
 context:
   pypi_name: planktonclas
   name: planktonclas-base
-  version: "0.2.3"
+  version: "0.2.4"
 
 package:
   name: ${{ name }}
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ pypi_name[0] }}/${{ pypi_name }}/${{ pypi_name }}-${{ version }}.tar.gz
-  sha256: b36c4eb09bf9e2256ac27464f999415a2b8912c03622e5d6ea9cbd6ead99fb33
+  sha256: 862a2eef5b3929294273172623f4c7ef40a2e922070c87d73cb080f5c60d4a96
 
 build:
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
